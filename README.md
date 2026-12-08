@@ -40,4 +40,6 @@ Puedes utilizarlo como referencia para estudiar el código, explorar los recurso
 
 ## 👨‍🏫 Autor
 
+**[Sebastian Ferreira Martinez](https://linktr.ee/SEBASFERREIRA)**
+
 Proyecto desarrollado como material de apoyo para la materia **Motores Gráficos Aplicados a Videojuegos**, de la carrera de **Ingeniería en Videojuegos**.
