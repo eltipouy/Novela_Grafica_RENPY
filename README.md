@@ -30,7 +30,7 @@ Puedes revisar los archivos para estudiar cómo se organizan los diálogos, cóm
 
 Si deseas descargar la carpeta completa del proyecto, puedes acceder a ella desde itch.io.
 
-**[Descargar el proyecto completo en itch.io](PEGAR_AQUÍ_EL_ENLACE_DE_ITCH_IO)**
+Descargar el proyecto completo en itch.io https://sebasferreira.itch.io/visualnovel
 
 ## 🎓 Uso educativo
 
